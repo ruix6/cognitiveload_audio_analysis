@@ -1,0 +1,14 @@
+eelbrain
+numpy
+scipy
+nolds
+matplotlib
+pandas
+mne
+tqdm
+seaborn
+mne-connectivity
+networkx
+nilearn
+statsmodels
+openpyxl
